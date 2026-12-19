@@ -1,25 +1,25 @@
 class Wodu < Formula
   desc "A quiet reader for Word documents and Markdown in the terminal, with the keys of Vim and Zotero Vim Plus"
   homepage "https://github.com/yebo-liu/wodu"
-  version "0.3.0"
+  version "0.3.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/yebo-liu/wodu/releases/download/v0.3.0/wodu-aarch64-apple-darwin.tar.xz"
-      sha256 "d0ed419107455a29864c36e5ae8d7227296d0ca46b9b7d437d0d842d1e90061f"
+      url "https://github.com/yebo-liu/wodu/releases/download/v0.3.1/wodu-aarch64-apple-darwin.tar.xz"
+      sha256 "94aa5f3334262dc8584d106ece1c4edc98a15a69dbd36e488fb9d4f92f62917b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/yebo-liu/wodu/releases/download/v0.3.0/wodu-x86_64-apple-darwin.tar.xz"
-      sha256 "c54431c545b2724bb0b50aa7dfe3cb5699c8b3c770241526ae9ad32a8026890e"
+      url "https://github.com/yebo-liu/wodu/releases/download/v0.3.1/wodu-x86_64-apple-darwin.tar.xz"
+      sha256 "c4d14b7e125d755732e788ebd81f2e65baf2225afcd8f5bdf6676e506002947b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/yebo-liu/wodu/releases/download/v0.3.0/wodu-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8254db8d59b9b25427746019917a74c3d0a49b7ef42b704c9cd4b97a14a341cf"
+      url "https://github.com/yebo-liu/wodu/releases/download/v0.3.1/wodu-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "4588e4272a77a28dd90e755ab7fef586310532f0c0283affad7d4708bd3658d6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/yebo-liu/wodu/releases/download/v0.3.0/wodu-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "54134ef9889e20de1bd16e5b7ae85dc428af36a0761bc1a4d18888a72ec648a7"
+      url "https://github.com/yebo-liu/wodu/releases/download/v0.3.1/wodu-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2cb328f7094705e10b46e95dcf58ccab75d8bb4f8a3cf75d5fc740344f092f09"
     end
   end
   license "MIT"
